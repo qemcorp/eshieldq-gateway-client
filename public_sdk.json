@@ -1,0 +1,97 @@
+{
+  "_comment": "Provenance and delta declaration for this published tree. `verified_id` is the sha256 of the release asset, or the tag's commit OID for a git-tag artifact, as verified against the publisher's SHA256SUMS and against the recorded first-observation digest. `files` declares what was published unchanged, what was stripped, and what was generated. Nothing here is hand-written.",
+  "artifact": "eshieldq-gateway-client",
+  "shape": "python-sdist",
+  "version": "4.1.59",
+  "release_tag": "py/eshieldq-gateway-client/v4.1.59",
+  "verified_id": "8b956353bdd0e5e799ee8886c77db666701fffcbb375e118d987472dc672094d",
+  "public_repo": "qemcorp/eshieldq-gateway-client",
+  "staged_utc": "2026-12-08T22:05:31Z",
+  "source_files": [
+    ".gitignore",
+    "LICENSE.md",
+    "PKG-INFO",
+    "README.md",
+    "eshieldq/gateway/client/__init__.py",
+    "eshieldq/gateway/client/cert_utils.py",
+    "eshieldq/gateway/client/client_acl.py",
+    "eshieldq/gateway/client/client_auth.py",
+    "eshieldq/gateway/client/client_base.py",
+    "eshieldq/gateway/client/client_certs.py",
+    "eshieldq/gateway/client/client_crypto.py",
+    "eshieldq/gateway/client/client_debug.py",
+    "eshieldq/gateway/client/client_eaas.py",
+    "eshieldq/gateway/client/client_identity.py",
+    "eshieldq/gateway/client/client_intf.py",
+    "eshieldq/gateway/client/client_ipsec.py",
+    "eshieldq/gateway/client/client_stats.py",
+    "eshieldq/gateway/client/client_sys.py",
+    "eshieldq/gateway/client/client_users.py",
+    "pyproject.toml"
+  ],
+  "files": {
+    "VERBATIM": {
+      "LICENSE.md": {
+        "sha256": "953e6299c0c7618b9d2e2b4e35343bf6feb5170ccf5cff96267839195120f1c6"
+      },
+      "eshieldq/gateway/client/__init__.py": {
+        "sha256": "e3cd81a47b8d668dc3cd0e55e40fd7de32800b604513ea0a151b8de17139f85c"
+      },
+      "eshieldq/gateway/client/cert_utils.py": {
+        "sha256": "f0f20729b6016a20a3859a13edc7397c5fddeabb85af9e3cafb34c7fa793f587"
+      },
+      "eshieldq/gateway/client/client_acl.py": {
+        "sha256": "488d3aaa97859090e905f9664e687a0d2f2e212f98e685ec62f0f6586de3faed"
+      },
+      "eshieldq/gateway/client/client_auth.py": {
+        "sha256": "25a334fd30a403b51b6afc84272495ac74a34c951c7f42d4922971701089e3b4"
+      },
+      "eshieldq/gateway/client/client_base.py": {
+        "sha256": "3a2d14a9c3ce373275980970d499a3f9426d7bb41d2c13fe42f5330db6d3cf28"
+      },
+      "eshieldq/gateway/client/client_certs.py": {
+        "sha256": "ca3e130392c0b4119b333b21987cba1a14006ab2acb7b90e2f30614a816c4bd2"
+      },
+      "eshieldq/gateway/client/client_crypto.py": {
+        "sha256": "5ca628ff2f1bf5f6ae2e4e76be3e5358d9a7af76d86a3c84c76d6d80a33c3c24"
+      },
+      "eshieldq/gateway/client/client_eaas.py": {
+        "sha256": "3d8957037769f9e2803d42f81f2142a08682162f3c7240391849bcad56cc5555"
+      },
+      "eshieldq/gateway/client/client_identity.py": {
+        "sha256": "16bba17809c2df9850e3a535b3e469b9ccb45bbf360e13b0fd22ff253cdec883"
+      },
+      "eshieldq/gateway/client/client_intf.py": {
+        "sha256": "1391d9fcf7ba1e16ff9a6beb4d45f602918f6d11abe1918afd588516ce587b58"
+      },
+      "eshieldq/gateway/client/client_ipsec.py": {
+        "sha256": "f1f7f000ab4cad86a8ae192380aff660d0f70c7761e7eb93f4992acae6a7019c"
+      },
+      "eshieldq/gateway/client/client_stats.py": {
+        "sha256": "e9fedc57cbe75700bac38dcc7d6fc76ffd3d64ae49919f993fda690c8712e081"
+      },
+      "eshieldq/gateway/client/client_sys.py": {
+        "sha256": "4098b5341abd21b8f8267804f6ebb739b97de6d002f4dca5738f9f5b4143c51b"
+      },
+      "eshieldq/gateway/client/client_users.py": {
+        "sha256": "6de90b4a676e738db9d97f3076dc31eedfe569bfca98540439a02efde9cc4796"
+      },
+      "pyproject.toml": {
+        "sha256": "ef06075aa6ec0d813e423fc0cb976f053c700dcf74a2c03aacc3469ad34628ad"
+      }
+    },
+    "REMOVED": [
+      ".gitignore",
+      "PKG-INFO",
+      "README.md",
+      "eshieldq/gateway/client/client_debug.py"
+    ],
+    "GENERATED": [
+      ".github/pypi/release_files.py",
+      ".github/workflows/publish-pypi.yml",
+      "README.md",
+      "SECURITY.md",
+      "public_sdk.json"
+    ]
+  }
+}
